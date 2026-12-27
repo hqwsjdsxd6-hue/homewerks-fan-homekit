@@ -1,0 +1,4 @@
+# never commit these
+scripts/config.json
+*.lock
+.DS_Store

@@ -1,0 +1,37 @@
+{
+  "platform": "Cmd4",
+  "name": "Network Control",
+  "_bridge": {
+    "username": "0E:AA:BB:CC:DD:EE",
+    "port": 52100,
+    "name": "Bathroom Fan"
+  },
+  "accessories": [
+    {
+      "type": "Switch",
+      "displayName": "Bathroom Fan",
+      "name": "Bathroom Fan",
+      "on": "FALSE",
+      "state_cmd": "/PATH/TO/homewerks-fan-homekit/scripts/fan.js",
+      "polling": [
+        { "characteristic": "on", "interval": 15000, "timeout": 8000 }
+      ],
+      "stateChangeResponseTime": 3
+    },
+    {
+      "type": "Lightbulb",
+      "displayName": "Bathroom Fan Light",
+      "name": "Bathroom Fan Light",
+      "on": "FALSE",
+      "brightness": 100,
+      "colorTemperature": 154,
+      "state_cmd": "/PATH/TO/homewerks-fan-homekit/scripts/light.js",
+      "polling": [
+        { "characteristic": "on", "interval": 16000, "timeout": 8000 },
+        { "characteristic": "brightness", "interval": 17000, "timeout": 8000 },
+        { "characteristic": "colorTemperature", "interval": 21000, "timeout": 8000 }
+      ],
+      "stateChangeResponseTime": 3
+    }
+  ]
+}
