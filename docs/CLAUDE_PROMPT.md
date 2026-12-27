@@ -4,7 +4,7 @@ Paste this into Claude Code, running on the machine that hosts your Homebridge. 
 
 ```
 I want to control my Homewerks bathroom fan (fan and light) in Apple Home through Homebridge, locally, using this repo:
-https://github.com/YOUR_ACCOUNT/homewerks-fan-homekit
+https://github.com/hqwsjdsxd6-hue/homewerks-fan-homekit
 
 Please follow its README step by step, and stop to ask me before each change. Rules:
 - Read-only first: help me find the fan's IP in my router (I will tell you my router type: [UniFi / other]), then run the read-only check

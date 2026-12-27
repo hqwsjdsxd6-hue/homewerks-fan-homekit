@@ -90,7 +90,7 @@ You need: a working Homebridge, Node.js 18+ on the same machine, and the fan on 
 **Step 2: check the fan answers (read-only, changes nothing).**
 
 ```bash
-git clone https://github.com/YOUR_ACCOUNT/homewerks-fan-homekit.git
+git clone https://github.com/hqwsjdsxd6-hue/homewerks-fan-homekit.git
 cd homewerks-fan-homekit/scripts
 cp config.example.json config.json      # then edit "host" to the fan's IP address
 node fan.js Get "Bathroom Fan" On       # prints true or false
@@ -130,6 +130,13 @@ down your other accessories.
   so it is not credited here. If you know it, add the link here.
 - **Unconfirmed:** whether the `MCU+PAS+` framing on port 8899 comes from a particular module vendor. Not claimed here.
 - **Unconfirmed:** whether other Homewerks models speak this protocol.
+
+## Note: the fan shows up as a Linkplay device on Bonjour
+
+On the one fan I tested, a read-only mDNS/Bonjour browse showed the fan advertising itself as a **`_linkplay._tcp`** service (with an HTTPS 3.0 security flag and
+UPnP), and ports 443, 49152 and 59152 were open besides 8899. It did **not** advertise AirPlay, RAOP or Spotify Connect, and nothing listened on the usual AirPlay ports.
+The HTTPS port asked for a client certificate, so I could not read its status page. This only says what the fan announces on the network; I am **not** claiming that
+the port 8899 protocol described above is Linkplay's.
 
 ## Using Claude (Claude Code) to walk you through it
 
